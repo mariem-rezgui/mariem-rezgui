@@ -1,16 +1,88 @@
-## Hi there 👋
+# Hi, I'm Mariem Rezgui 👋
 
-<!--
-**mariem-rezgui/mariem-rezgui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer who builds modern and user-friendly applications.
 
-Here are some ideas to get you started:
+I recently graduated in Information Systems Development (Développement des Systèmes d'Information) and have experience building web applications using modern technologies, and microservices architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Technical Skills
+
+### Frontend
+
+* React.js
+* Angular
+* JavaScript
+* HTML
+* CSS
+
+### Backend
+
+* Node.js
+* Express.js
+* Spring Boot
+* Laravel
+* .NET
+
+### Databases
+
+* MongoDB
+* MySQL
+  
+### Programming Languages
+
+* Java
+* JavaScript
+* C#
+* PHP
+
+### Tools & Technologies
+
+* Git
+* GitHub
+* REST APIs
+* Microservices Architecture
+* JWT Authentication
+* Postman
+* Visual Studio Code
+* Visual Studio
+
+---
+
+## Featured Projects
+
+### SOURDI – AI-Powered Educational Platform
+
+Final year project developed as part of my academic curriculum.
+
+My contributions included:
+
+* Frontend development using React.js
+* Backend development using Node.js and Express.js
+* Database design and management with MongoDB
+* Implementation of authentication and authorization mechanisms
+* Integration of artificial intelligence functionalities
+* Development of messaging, notification, gamification, calendar, and dashboard modules
+* Design and implementation of a microservices architecture
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB, Microservices, JWT, Gemini AI
+
+*Note: The source code is private due to confidentiality agreements.*
+
+---
+
+### Internship Project
+
+Development of a full-stack web application during my professional internship, involving both frontend and backend implementation.
+
+---
+
+
+
+
+
+## Contact
+
+* LinkedIn: Coming soon
+* Email: [rezguimariem751@gmail.com](mailto:rezguimariem751@gmail.com)
+
